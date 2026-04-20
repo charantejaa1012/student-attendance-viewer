@@ -1,0 +1,56 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button {
+  border-radius: 6px;
+  border: none;
+  background: #334155;
+  color: white;
+}
+
+button:hover {
+  background: #475569;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card {
+  margin: 10px auto;
+  padding: 12px;
+  width: 60%;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.green {
+  background: #16a34a;
+}
+
+.red {
+  background: #dc2626;
+}
+
+.selected {
+  border: 3px solid yellow;
+  transform: scale(1.03);
+}
